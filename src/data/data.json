@@ -1,0 +1,66 @@
+[
+  {
+    "title": "Mediterranean Chickpea Salad",
+    "slug": "mediterranean-chickpea-salad",
+    "overview": "A vibrant, protein-packed salad with chickpeas, cucumber, tomato, olives, and feta tossed in a lemon-herb dressing.",
+    "servings": 2,
+    "prepMinutes": 15,
+    "cookMinutes": 0
+  },
+  {
+    "title": "Avocado & Tomato Wholegrain Toast",
+    "slug": "avocado-tomato-wholegrain-toast",
+    "overview": "Creamy smashed avocado and ripe tomatoes on toasted wholegrain bread — a quick, nutrient-dense breakfast or snack.",
+    "servings": 1,
+    "prepMinutes": 5,
+    "cookMinutes": 5
+  },
+  {
+    "title": "One-Pan Lemon Garlic Salmon with Asparagus",
+    "slug": "one-pan-lemon-garlic-salmon-with-asparagus",
+    "overview": "Flaky salmon fillets roasted alongside tender asparagus spears with bright lemon and garlic — all on one pan.",
+    "servings": 2,
+    "prepMinutes": 10,
+    "cookMinutes": 15
+  },
+  {
+    "title": "Quinoa Veggie Power Bowl",
+    "slug": "quinoa-veggie-power-bowl",
+    "overview": "Fluffy quinoa topped with roasted vegetables, leafy greens, and a tahini drizzle for a filling, balanced meal.",
+    "servings": 2,
+    "prepMinutes": 10,
+    "cookMinutes": 20
+  },
+  {
+    "title": "Sweet Potato & Black Bean Tacos",
+    "slug": "sweet-potato-black-bean-tacos",
+    "overview": "Smoky roasted sweet potato and seasoned black beans piled into warm corn tortillas with fresh salsa and lime.",
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 25
+  },
+  {
+    "title": "Greek Yogurt Berry Parfait",
+    "slug": "greek-yogurt-berry-parfait",
+    "overview": "Layers of thick Greek yogurt, mixed berries, and crunchy granola make this a speedy, wholesome breakfast.",
+    "servings": 1,
+    "prepMinutes": 5,
+    "cookMinutes": 0
+  },
+  {
+    "title": "Lentil & Spinach Soup",
+    "slug": "lentil-spinach-soup",
+    "overview": "A hearty, warming soup of red lentils, wilted spinach, and aromatic spices — ready in under 30 minutes.",
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 20
+  },
+  {
+    "title": "Banana Oat Pancakes",
+    "slug": "banana-oat-pancakes",
+    "overview": "Naturally sweet two-ingredient pancakes made with ripe banana and oats — gluten-free and ready in minutes.",
+    "servings": 2,
+    "prepMinutes": 5,
+    "cookMinutes": 10
+  }
+]
